@@ -65,7 +65,7 @@ two tricks
 * Experience replay buffer - store transitions in buffer instead of discarding them -> sample random minibatch each update -> break temporal correlation - i.i.d samples - Each transition is used many times- sample efficient
 * Delayed target network - fix a network for the next state and update this network only after a few steps -  increases network stability
 * ![Pasted image 20261029132907](pictures/Pasted%20image%2020261029132907.png)
-DQN. works well but it has one central problem which is the overestimation bias.
+DQN. Works well but it has one central problem which is the overestimation bias.
 The over estimation bias is caused due to the "max" operation in the Q learning function. Early in the training it amplifies  errors since according to Jensen's inequality taking the Expection of the max is always bigger than taking the max of the expectations
 $$\mathbb{E}\left[\max_a Q(S, a)\right] \ge \max_a \mathbb{E}\left[Q(S, a)\right]$$
 Double DQN fixes this
