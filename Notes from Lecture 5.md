@@ -39,10 +39,11 @@ High Variance:
 getting similar high rewards although one fails and one succedes
 We can substract the baseline from the reward to go.![Pasted image 20261101173301](pictures/Pasted%20image%2020261101173301.png)
 
+The bias usually might be the value function(because it is not depends on the action)
 The reward to go is actually a monte carlo estimate of the Q function!
 ![Pasted image 20261101173554](pictures/Pasted%20image%2020261101173554.png)
 
-Adantage function:
+Advantage function:
 How much better is it to take action a in state s?
 ![Pasted image 20261101173726](pictures/Pasted%20image%2020261101173726.png)
 If we plug this into the formula is better than our average performence (better, will increase expectation, worse, will decrease expectation.

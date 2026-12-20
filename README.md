@@ -11,6 +11,7 @@ Course exercises live in a separate repository: [Z30G0D/ethz-robotics-ml-2026](h
 | Path | What it is |
 | --- | --- |
 | `Notes from Lecture 3.md` … `Notes from Lecture 11 (final!).md` | One file per lecture |
+| `points_from_articles.md` | Notes on papers read for the course: AMP, large behavior models, PPO, and SAC |
 | `pictures/` | Slide screenshots linked from the lecture notes |
 
 The text itself is small. Almost all of the size is the images in `pictures/`.
