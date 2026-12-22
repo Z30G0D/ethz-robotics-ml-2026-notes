@@ -56,7 +56,7 @@ Schulman, J., Wolski, F., Dhariwal, P., Radford, A., & Klimov, O. (2017). _Proxi
 Point from PPO article (exercise 3 HW 4)
 
 Proximal Policy optimization:
-The article list the PPO algorithm as developed from the previos TRPO method that was introduced earlier where:
+The article list the PPO algorithm as developed from the previous TRPO method that was introduced earlier where:
 ![Pasted image 20261217132135](pictures/Pasted%20image%2020261217132135.png)
 Where the advantage function is:
 ![Pasted image 20261217132345](pictures/Pasted%20image%2020261217132345.png)
@@ -102,7 +102,7 @@ Key Distinctions Between SAC and PPO
 | Dimension               | **PPO (Proximal Policy Optimization)**                                                                                                                                   | **SAC (Soft Actor-Critic)**                                                                                                                         |
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Learning Setup**      | **On-policy:** Must collect fresh environment samples for nearly every policy update1unfold_less.                                                                        | **Off-policy:** Stores transitions in a replay buffer ($\mathcal{D}$) and reuses past experience across gradient steps.                             |
-| **Sample Efficiency**   | **Lower sample efficiency:** Requires large trajectory batches to maintain update stability.                                                                             | **High sample efficiency:** Outperforms on-policy methods by significantly reducing the total environment steps needed28.                           |
+| **Sample Efficiency**   | **Lower sample efficiency:** Requires large trajectory batches to maintain update stability.                                                                             | **High sample efficiency:** Outperforms on-policy methods by significantly reducing the total environment steps needed.                             |
 | **Core Objective**      | **Clipped surrogate loss (**$L^{\text{CLIP}}$**):** Restricts the policy ratio $r_t(\theta)$ within $[1-\epsilon, 1+\epsilon]$ to prevent destructive policy updates910. | **Maximum entropy loss:** Optimizes expected return plus entropy ($r + \alpha \mathcal{H}$) directly in the soft Bellman backup.                    |
 | **Role of Entropy**     | **Auxiliary bonus:** Entropy ($c_2 S[\pi_\theta]$) is added to the objective as an optional scalar regularizer for exploration1112.                                      | **Core framework:** Entropy is part of the optimization objective and its weight ($\alpha$) is automatically tuned via gradient descent2more_horiz. |
 | **Critic Architecture** | Uses a single state-value estimator $V(s)$ (or a shared policy-value network).                                                                                           | Uses **Clipped Double Q-Learning** (two soft Q-functions, $Q_{\theta_1}, Q_{\theta_2}$) and target networks to eliminate value overestimation bias. |
@@ -115,3 +115,8 @@ Summary of Differences
 2. **First-Order Simplicity vs. Dual Q-Learning:** PPO relies on first-order updates with a simple clipping trick to enforce a pessimistic lower bound on policy updates10more_horiz. SAC combines two soft Q-networks with automatic temperature adjustment ($\alpha$) to balance exploration and exploitation dynamically
 3. **Exploration Strategy:** PPO relies on stochastic noise or a fixed entropy bonus1112. SAC forces the policy to remain as random as possible while accomplishing the task, leading to multi-modal behavior and strong robustness against model or estimation errors
 
+* SAC has a stochastic actor (unlike PPO where it's deterministic) since the action is sampeld out of a distribution and doesn't take the max from the possible options.
+* Maximum entropy reinforcement learning optimizes policies to maximize both the expected return and the expected entropy of the policy
+* Maximum entropy loss is good because:
+	* Encourages exploration
+	* Assigns high probability for two possible actions that lead to good reward (multi modal)
