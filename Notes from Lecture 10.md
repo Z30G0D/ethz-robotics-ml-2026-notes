@@ -1,3 +1,5 @@
+[Lecture 9](<Notes from Lecture 9.md>) · [Table of contents](README.md) · [Lecture 11](<Notes from Lecture 11 (final!).md>)
+
 Is scaling robot data all we need?
 Yes
 

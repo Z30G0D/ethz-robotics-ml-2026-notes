@@ -1,3 +1,5 @@
+[Lecture 7](<Notes from Lecture 7.md>) · [Table of contents](README.md) · [Lecture 9](<Notes from Lecture 9.md>)
+
 World models
 * Batter can hit fast balls by anticipating location - our perception allows decide when to hit the ball using an internal world model.
 * The basebballer initiate a swing even before the ball reach it's visual location to hit since he knows when to swing w/o visual actual location.![Pasted image 20261110181208](pictures/Pasted%20image%2020261110181208.png)

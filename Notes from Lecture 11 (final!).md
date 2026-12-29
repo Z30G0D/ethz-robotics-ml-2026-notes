@@ -1,3 +1,5 @@
+[Lecture 10](<Notes from Lecture 10.md>) · [Table of contents](README.md)
+
 Every wee on twitter: Robotics is solved! (haha)
 Twitter is flooded with announcments.
 

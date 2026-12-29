@@ -1,3 +1,5 @@
+[Lecture 4](<Notes from Lecture 4.md>) · [Table of contents](README.md) · [Lecture 6](<Notes from Lecture 6.md>)
+
 Everything up until now was value based method -  learn what every possible action is worth and hope argmax will extract the best policy.
 * Difficult to scale to high dimension.
   
