@@ -1,3 +1,4 @@
+[Table of contents](README.md)
 
 ---
 Bagherieh, O., Balaji, N. N. A., Chen, C., Gonzalez, J. T., Heravi, N., Islam, F., Li, X., Regli, J.-B., Ren, K., Švec, P., Yoon, D. J., Müller, M., & Koltun, V. (2026). _On Agentic Manipulation Policies_. http://arxiv.org/abs/2611.09892

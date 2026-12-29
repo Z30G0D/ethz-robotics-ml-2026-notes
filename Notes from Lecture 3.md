@@ -1,3 +1,4 @@
+[Table of contents](README.md) · [Lecture 4](<Notes from Lecture 4.md>)
 
 * Adding fake data (more real cameras, but labeling is   different than the original one, fake labeling)  to introduce augmentation to behavioral cloning.
 

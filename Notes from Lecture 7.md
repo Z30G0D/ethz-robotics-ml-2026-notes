@@ -1,3 +1,5 @@
+[Lecture 6](<Notes from Lecture 6.md>) · [Table of contents](README.md) · [Lecture 8](<Notes from Lecture 8.md>)
+
 Two limitations of reactive policies (single frame, single prediction):
 1. Long term memory (what did i do 10 sec ago) , estimating speeds of other objects etc..
 2. Actions smoothnes, less jerkiness - single step model produce jerky actions

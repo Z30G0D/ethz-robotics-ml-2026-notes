@@ -1,3 +1,5 @@
+[Lecture 3](<Notes from Lecture 3.md>) · [Table of contents](README.md) · [Lecture 5](<Notes from Lecture 5.md>)
+
 * Limitiation on imitation learning - we cannot be better than the expert trajectories (that's why RL is needed)
 * ![Pasted image 20261021145418](pictures/Pasted%20image%2020261021145418.png)
 

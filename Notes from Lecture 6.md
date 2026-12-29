@@ -1,3 +1,5 @@
+[Lecture 5](<Notes from Lecture 5.md>) · [Table of contents](README.md) · [Lecture 7](<Notes from Lecture 7.md>)
+
 Why generative models are needed?
 1. Stochasticity - many ways to close drawer in 7 DOF
 2. Expert incosistency - Human operators might use different "modes" across trials

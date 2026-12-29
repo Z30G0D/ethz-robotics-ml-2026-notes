@@ -1,3 +1,5 @@
+[Lecture 8](<Notes from Lecture 8.md>) · [Table of contents](README.md) · [Lecture 10](<Notes from Lecture 10.md>)
+
 Generalist Robot Policies
 
 In previous lectures we covered 
